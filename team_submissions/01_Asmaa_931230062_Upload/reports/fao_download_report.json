@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "mode": "OFFLINE",
+  "checked_at_utc": "2026-12-10T12:23:46.155584+00:00",
+  "snapshot": "data/raw/fao_api/2026-12-09",
+  "series_count": 13,
+  "compared_original_rows": 1482,
+  "failing_rows": 0,
+  "method": "Exact series metadata match, then original chart date/price versus public API date/price",
+  "provenance": "Original manual exports retained; remote API responses are independently downloaded by code",
+  "api_docs": "https://fpma-documentation.web.app/docs/api-docs/series-price/",
+  "candidate_manifest": "reports/fao_download_manifest.csv"
+}

@@ -1,0 +1,14 @@
+series_name,series_uuid,original_rows,api_datapoints,failing_rows
+"Egypt, RETAIL, National Average, Sugar, EGP/Kg",08db7bb5-3790-4429-8072-608c9b07715c,142,141,0
+"Egypt, RETAIL, National Average, Wheat, EGP/Kg",2c900c0c-a3ce-4ea4-ab96-c7bc9b34b579,73,69,0
+"Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg",2ff19185-2b1d-4640-97e9-d99164621010,118,118,0
+"Egypt, RETAIL, National Average, Onions, EGP/Kg",3a3f076e-08eb-4ae7-b9db-2f93b8269dff,66,57,0
+"Egypt, RETAIL, National Average, Milk, EGP/Liter",6b8e500a-e2a6-4d5f-8774-d100d78f68c8,118,118,0
+"Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg",7f51ebf1-1842-44f0-b021-4202826df612,142,141,0
+"Egypt, RETAIL, National Average, Chicken, EGP/1 unit",835ac6b2-93bb-4aed-b0d1-40aca692b73b,118,117,0
+"Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg",9eea3d84-d1d2-42a1-a13c-2706feff1dbc,142,141,0
+"Egypt, RETAIL, National Average, Potatoes, EGP/Kg",adc06a33-3e54-4fae-af95-7d8c2d8417db,142,140,0
+"Egypt, RETAIL, National Average, Tomatoes, EGP/Kg",b259603c-1b4b-40d2-925d-5ca0057288df,142,140,0
+"Egypt, RETAIL, National Average, Beef meat, EGP/Kg",c24cdc43-fea8-4c00-aab2-13b5050c0a74,133,132,0
+"Egypt, RETAIL, National Average, Bananas, EGP/Kg",d674c1f6-6be4-409a-b3eb-e540cf29caf4,73,69,0
+"Egypt, RETAIL, National Average, Eggs, EGP/1 unit",ec7666d0-75f7-4199-a9d4-5fa9cdd4f7ef,73,69,0

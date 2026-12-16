@@ -104,7 +104,7 @@ class Snapshot:
         if offline:
             folders = sorted(path for path in RAW_DIR.glob("*") if path.is_dir())
             if not folders:
-                raise FileNotFoundError("FAO API cache missing; run python src/asmaa/download_fao.py online once")
+                raise FileNotFoundError("FAO API cache missing; run python src/download_fao.py online once")
             self.directory = folders[-1]
         else:
             self.directory = RAW_DIR / datetime.now(timezone.utc).strftime("%Y-%m-%d")

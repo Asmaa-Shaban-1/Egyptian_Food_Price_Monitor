@@ -1,0 +1,44 @@
+column,data_type,description,source,unit,missing_count,missing_percentage,example
+monthly_id,str,Unique identifier for each monthly price record.,Derived from FAO,Not applicable,0,0.0,MONTHLY_00582
+iso3_country_code,str,ISO alpha-3 country code. EGY represents Egypt.,FAO,Not applicable,0,0.0,EGY
+country,str,Country name.,FAO,Not applicable,0,0.0,Egypt
+month,str,Observation month in YYYY-MM format.,FAO,Not applicable,0,0.0,2015-01
+year,int64,Calendar year of the monthly observation.,FAO,Not applicable,0,0.0,2015
+month_number,int64,Calendar month number from 1 to 12.,FAO,Not applicable,0,0.0,1
+market_normalized,str,Standardized market name. National represents Egypt-wide prices.,FAO,Not applicable,0,0.0,national
+commodity,str,Original food commodity name.,FAO,Not applicable,0,0.0,Potatoes
+price_type,str,Price category: RETAIL or WHOLESALE.,FAO,Not applicable,0,0.0,RETAIL
+currency,str,Currency code. EGP represents Egyptian pounds.,FAO,Not applicable,0,0.0,EGP
+standard_unit,str,"Standardized measurement unit: kg, liter or unit.",FAO,Not applicable,0,0.0,kg
+median_price,float64,Median available standardized food price for the month.,Derived from FAO,EGP per standard_unit,30,2.02,2.9
+mean_price,float64,Arithmetic mean of available standardized monthly prices.,Derived from FAO,EGP per standard_unit,30,2.02,2.9
+min_price,float64,Minimum available standardized price within the monthly group.,Derived from FAO,EGP per standard_unit,30,2.02,2.9
+max_price,float64,Maximum available standardized price within the monthly group.,Derived from FAO,EGP per standard_unit,30,2.02,2.9
+observation_count,int64,Total original observations contributing to the monthly group.,Derived from FAO,Count,0,0.0,1
+valid_price_count,int64,Number of non-missing valid price observations.,Derived from FAO,Count,0,0.0,1
+outlier_count,int64,Number of observations flagged as potential IQR outliers.,Derived from FAO,Count,0,0.0,0
+missing_price_count,int64,Number of missing price observations in the monthly group.,Derived from FAO,Count,0,0.0,0
+is_missing_price,bool,True when no valid monthly median price is available.,Derived from FAO,Not applicable,0,0.0,False
+has_outlier,bool,True when the monthly group contains a potential outlier.,Derived from FAO,Not applicable,0,0.0,False
+previous_year_price,float64,Median price for the same commodity and calendar month one year earlier.,Derived from FAO,EGP per standard_unit,186,12.55,2.9
+previous_year_monthly_id,str,Identifier of the corresponding previous-year monthly record.,Derived from FAO,Not applicable,156,10.53,MONTHLY_00582
+yoy_change_pct,float64,Percentage price change compared with the same month in the previous year.,Derived from FAO,Percent,189,12.75,84.48
+exchange_rate_egp_per_usd,float64,World Bank annual official exchange rate in EGP per USD.,World Bank / Integration,EGP/USD,130,8.77,7.69125833333333
+inflation_pct,float64,World Bank annual consumer price inflation percentage.,World Bank / Integration,Percent,130,8.77,10.370490343517
+economic_merge_status,str,Result of joining monthly prices with annual economic indicators.,World Bank / Integration,Not applicable,0,0.0,both
+economic_data_available,bool,True when both annual inflation and exchange rate are available.,World Bank / Integration,Not applicable,0,0.0,True
+governorate,str,Matched governorate name or national classification.,FAO / Wikipedia / Integration,Not applicable,0,0.0,national
+match_method,str,Method used to match the market with its geographic classification.,FAO / Wikipedia / Integration,Not applicable,0,0.0,national
+similarity_score,float64,"Text similarity score from 0 to 100, when applicable.",FAO / Wikipedia / Integration,Score from 0 to 100,1482,100.0,
+market_merge_status,str,Result of joining monthly prices with the market mapping table.,FAO / Wikipedia / Integration,Not applicable,0,0.0,both
+governorate_population,float64,Governorate population estimate from the geographic reference.,Wikipedia,Persons,1482,100.0,
+governorate_area_km2,float64,Governorate area in square kilometers.,Wikipedia,km2,1482,100.0,
+governorate_capital,float64,Administrative capital of the governorate.,Wikipedia,Not applicable,1482,100.0,
+economic_region,float64,Economic region associated with the governorate.,Wikipedia,Not applicable,1482,100.0,
+geo_source_file,float64,Original cached geographic source filename.,Wikipedia,Not applicable,1482,100.0,
+geo_source_table,float64,Source HTML table identifier.,Wikipedia,Not applicable,1482,100.0,
+geo_source_row,float64,Original geographic reference row identifier.,Wikipedia,Not applicable,1482,100.0,
+geographic_merge_status,str,"Geographic join result, including national_not_applicable.",FAO / Wikipedia / Integration,Not applicable,0,0.0,national_not_applicable
+geographic_level,str,Geographic observation level: national or governorate.,FAO / Wikipedia / Integration,Not applicable,0,0.0,national
+economic_indicator_frequency,str,"Frequency of economic indicators, which is annual.",World Bank / Integration,Not applicable,0,0.0,annual
+population_reference_year,float64,Reference year of governorate population estimates.,Wikipedia,Not applicable,1482,100.0,

@@ -1,0 +1,44 @@
+{
+    "project_name": "Egyptian Food Price Monitor",
+    "country": "Egypt",
+    "country_code": "EGY",
+    "dataset_file": "egypt_food_prices_monthly.csv",
+    "published_at_utc": "2026-12-10T12:24:32.206893+00:00",
+    "rows": 1482,
+    "columns": 43,
+    "first_month": "2015-01",
+    "last_month": "2026-10",
+    "unique_months": 142,
+    "unique_commodities": 13,
+    "price_frequency": "monthly",
+    "economic_indicator_frequency": "annual",
+    "currency": "EGP",
+    "standard_units": [
+        "kg",
+        "liter",
+        "unit"
+    ],
+    "missing_monthly_prices": 30,
+    "available_yoy_values": 1293,
+    "missing_economic_records": 130,
+    "national_records": 1482,
+    "validation_checks_passed": 18,
+    "sha256": "741ee4c7e99685d4858b7ac9ff9a8338a7bd1c22d7d934ff856f83e8c647337a",
+    "raw_manifest": "data\\raw\\MANIFEST.csv",
+    "sources": {
+        "FAO": "https://www.fao.org/giews/food-prices/price-tool/en/",
+        "World Bank": "https://api.worldbank.org/v2",
+        "Wikipedia": "https://en.wikipedia.org/wiki/Subdivisions_of_Egypt"
+    },
+    "refresh_frequency": "monthly",
+    "limitations": [
+        "FAO prices are national retail averages.",
+        "Local governorate price series are unavailable in the collected data.",
+        "Wholesale prices are not present in the collected data.",
+        "Missing prices are not imputed.",
+        "Potential outliers are retained and flagged.",
+        "Economic indicators are annual, not monthly.",
+        "Some recent years lack economic indicators.",
+        "FAO snapshots currently originate from manual chart-data exports."
+    ]
+}

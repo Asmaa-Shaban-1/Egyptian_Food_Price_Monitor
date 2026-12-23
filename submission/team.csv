@@ -1,0 +1,7 @@
+﻿name,student_id,assigned_role,owned_files
+Asmaa Mohamed Helmy Shaaban,931230062,Files and profiling,src/asmaa/discovery.py; src/asmaa/profiling.py; src/asmaa/download_fao.py; data/raw/MANIFEST.csv; src/asmaa/test_download_fao.py; notebooks/01_exploration.ipynb
+Moaz Riyad Ismail,931230313,API and integration,src/ingestion.py (World Bank); src/moaz/integration.py; src/moaz/test_pagination.py; src/merge_audit.py; src/moaz/test_merge_audit.py
+Youssef Ashraf Samir Mohamed,931250618,Scraping and text,src/ingestion.py (Wikipedia); src/youssef/text_processing.py
+Mariam Taha Abdel Aaty Metwally,931230300,Cleaning,src/mariam/cleaning.py; reports/cleaning_changelog.csv; data/rejected/
+Doha Mohamed Ibrahim Ibrahim,931250568,Dates and transformation,src/doha/transformation.py; src/doha/visualization.py; reports/figures/
+Abdelrahman Ezat Hassan,931230162,Validation and publishing,src/abdelrahman/validation.py; src/abdelrahman/publishing.py; src/pipeline.py; config.yaml; README.md; schedule.md; src/abdelrahman/test_validation.py; requirements-notebooks.txt

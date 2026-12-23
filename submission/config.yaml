@@ -1,0 +1,49 @@
+
+project:
+  name: Egyptian Food Price Monitor
+  country: Egypt
+  country_code: EGY
+
+date_range:
+  start: "2015-01-01"
+  end: "2026-10-31"
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  rejected: data/rejected
+  final: data/final
+  reports: reports
+  figures: reports/figures
+  logs: logs
+
+sources:
+  fao:
+    url: https://www.fao.org/giews/food-prices/price-tool/en/
+    api_base_url: https://fpma.fao.org/giews/v4/global/price_module/api/v1/
+    directory: data/raw/fao
+
+  world_bank:
+    base_url: https://api.worldbank.org/v2
+    country: EGY
+    indicators:
+      inflation: FP.CPI.TOTL.ZG
+      exchange_rate: PA.NUS.FCRF
+    per_page: 5
+
+  wikipedia:
+    url: https://en.wikipedia.org/wiki/Subdivisions_of_Egypt
+    request_delay: 1
+
+requests:
+  timeout: 30
+  max_retries: 3
+  contact_email: asmaa05mo@gmail.com
+
+cleaning:
+  fuzzy_match_threshold: 85
+  outlier_iqr_multiplier: 1.5
+
+publishing:
+  refresh_frequency: monthly
+

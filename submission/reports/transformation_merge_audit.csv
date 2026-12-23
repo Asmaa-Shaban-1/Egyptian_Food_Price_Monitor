@@ -1,0 +1,3 @@
+stage,merge,keys,cardinality,left_rows,right_rows,matched,left_only,right_only,rows_after,expected_rows_after,status,error
+Transformation,Clean observations + monthly source identifiers,"iso3_country_code, country, month, year, month_number, market_normalized, commodity, price_type, currency, standard_unit",many_to_one,1482,1482,1482,0,0,1482,1482,PASSED,
+Transformation,Monthly prices + same calendar month previous year,"iso3_country_code, market_normalized, commodity, price_type, currency, standard_unit, year, month_number",one_to_one,1482,1482,1326,156,156,1482,1482,PASSED,

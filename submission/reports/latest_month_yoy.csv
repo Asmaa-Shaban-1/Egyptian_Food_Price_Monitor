@@ -1,0 +1,14 @@
+month,commodity,market_normalized,price_type,standard_unit,median_price,previous_year_price,yoy_change_pct
+2026-10,Potatoes,national,RETAIL,kg,24.65,13.84,78.11
+2026-10,Onions,national,RETAIL,kg,19.98,15.76,26.78
+2026-10,Beef meat,national,RETAIL,kg,453.04,413.96,9.44
+2026-10,Milk,national,RETAIL,liter,36.38,33.38,8.99
+2026-10,Wheat,national,RETAIL,kg,29.64,27.5,7.78
+2026-10,Chicken,national,RETAIL,unit,139.48,130.0,7.29
+2026-10,Wheat (flour),national,RETAIL,kg,24.18,22.62,6.9
+2026-10,Bananas,national,RETAIL,kg,40.7,38.67,5.25
+2026-10,Tomatoes,national,RETAIL,kg,21.67,21.08,2.8
+2026-10,Rice (unpackaged),national,RETAIL,kg,29.71,28.96,2.59
+2026-10,Rice (packaged),national,RETAIL,kg,39.07,38.53,1.4
+2026-10,Sugar,national,RETAIL,kg,39.97,42.4,-5.73
+2026-10,Eggs,national,RETAIL,unit,4.44,5.52,-19.57

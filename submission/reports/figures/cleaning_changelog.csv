@@ -1,0 +1,26 @@
+source,step,column,rule,rows_affected,before_example,after_example
+FAO,Fill missing values,iso3_country_code,Fill confirmed Egyptian records with EGY,1482,NaN,EGY
+FAO,Date conversion,Date,Parse MM/DD/YYYY and use UTC,1482,01/01/2017,2017-01-01 UTC
+FAO,Date range validation,Date,Reject records outside configured window,0,,
+FAO,Numeric validation,price,Reject non-numeric prices,0,,
+FAO,Price validation,price,Reject prices less than or equal to zero,0,,
+FAO,Missing price policy,price,Preserve missing prices without imputation,30,NaN,NaN; flagged
+FAO,Deduplication,"Date, series_name, price",Remove identical business records,0,,
+FAO,Outlier detection,price,Flag potential outliers using 1.5 x IQR,27,Unflagged,is_outlier = True
+World Bank,Data type conversion,year,Convert year to integer,22,,
+World Bank,Numeric validation,value,Reject non-numeric indicator values,0,,
+World Bank,Missing value policy,value,Do not fabricate missing yearly indicators,0,,
+World Bank,Country validation,country_code,Keep Egypt records only,0,,
+World Bank,Exchange rate validation,value,Exchange rate must be positive,0,,
+World Bank,Deduplication,"country_code, indicator_code, year, value",Remove identical indicator records,0,,
+Wikipedia,Rename columns,Headers,Standardize scraped column names,28,Governorates[25][26] Name Name,governorate
+Wikipedia,Text cleaning,governorate,Remove footnotes and extra whitespace,1,,
+Wikipedia,Text cleaning,capital,Remove footnotes and extra whitespace,0,,
+Wikipedia,Text cleaning,economic_region,Remove footnotes and extra whitespace,0,,
+Wikipedia,Remove aggregate row,governorate,Keep individual governorates only,1,,
+Wikipedia,Numeric conversion,population,Remove commas and parse numeric values,27,,
+Wikipedia,Numeric conversion,area_km2,Remove commas and parse numeric values,27,,
+Wikipedia,Numeric conversion,area_sq_mi,Remove commas and parse numeric values,27,,
+Wikipedia,Numeric conversion,density_km2,Remove commas and parse numeric values,27,,
+Wikipedia,Numeric conversion,density_sq_mi,Remove commas and parse numeric values,27,,
+Wikipedia,Deduplication,governorate,Remove identical governorate records,0,,

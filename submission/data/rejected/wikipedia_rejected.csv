@@ -1,0 +1,2 @@
+governorate,area_km2,area_sq_mi,population,density_km2,density_sq_mi,capital,economic_region,source_file,source_table,source_row,reject_reason
+Total,1010407,390120,106668704,106.0,270.0,Cairo,,egypt_governorates_2026-12-09.html,2,28,National aggregate row

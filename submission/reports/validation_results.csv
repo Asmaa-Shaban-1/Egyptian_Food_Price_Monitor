@@ -1,0 +1,19 @@
+check,passed,failing_rows
+01 - Unique Monthly IDs,True,0
+02 - Unique Business Keys,True,0
+03 - Valid Country Code,True,0
+04 - Valid Monthly Dates,True,0
+05 - Dates Within Configured Range,True,0
+06 - Positive Available Food Prices,True,0
+07 - Valid Price Types,True,0
+08 - Valid Currency,True,0
+09 - Consistent Commodity Units,True,0
+10 - Valid Geographic Classification,True,0
+11 - Valid Governorate Names,True,0
+12 - Positive Available Exchange Rates,True,0
+13 - Correct Missing Price Flags,True,0
+14 - Correct YoY Calculations,True,0
+15 - Row Count Reconciliation,True,0
+16 - Source Traceability,True,0
+17 - Economic Indicators Consistency,True,0
+18 - Raw Files SHA256 Verification,True,0

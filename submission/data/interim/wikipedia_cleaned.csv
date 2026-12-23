@@ -1,0 +1,28 @@
+governorate,area_km2,area_sq_mi,population,density_km2,density_sq_mi,capital,economic_region,source_file,source_table,source_row
+Alexandria,2300,890,5703824,2480.0,6400.0,Alexandria,Alexandria,egypt_governorates_2026-12-09.html,2,1
+Aswan,62726,24219,1698201,27.0,70.0,Aswan,South Upper Egypt,egypt_governorates_2026-12-09.html,2,2
+Asyut,25926,10010,5071485,196.0,510.0,Asyut,Asyut,egypt_governorates_2026-12-09.html,2,3
+Beheira,9826,3794,6940234,706.0,1830.0,Damanhur,Alexandria,egypt_governorates_2026-12-09.html,2,4
+Beni Suef,10954,4229,3618395,330.0,850.0,Beni Suef,North Upper Egypt,egypt_governorates_2026-12-09.html,2,5
+Cairo,3085,1191,10456284,3389.0,8780.0,Cairo,Greater Cairo,egypt_governorates_2026-12-09.html,2,6
+Dakahlia,3538,1366,7058212,1995.0,5170.0,Mansoura,Delta,egypt_governorates_2026-12-09.html,2,7
+Damietta,910,350,2023380,2223.0,5760.0,Damietta,Delta,egypt_governorates_2026-12-09.html,2,8
+Faiyum,6068,2343,4141222,682.0,1770.0,Faiyum,North Upper Egypt,egypt_governorates_2026-12-09.html,2,9
+Gharbia,1942,750,5483000,2823.0,7310.0,Tanta,Delta,egypt_governorates_2026-12-09.html,2,10
+Giza,13184,5090,9534283,723.0,1870.0,Giza,Greater Cairo,egypt_governorates_2026-12-09.html,2,11
+Ismailia,5067,1956,1482999,293.0,760.0,Ismailia,Suez Canal,egypt_governorates_2026-12-09.html,2,12
+Kafr El Sheikh,3467,1339,3731540,1076.0,2790.0,Kafr El Sheikh,Delta,egypt_governorates_2026-12-09.html,2,13
+Luxor,460,180,1429385,3107.0,8050.0,Luxor,South Upper Egypt,egypt_governorates_2026-12-09.html,2,14
+Matrouh,166563,64310,580304,3.0,7.8,Marsa Matruh,Alexandria,egypt_governorates_2026-12-09.html,2,15
+Minya,32279,12463,6332918,196.0,510.0,Minya,North Upper Egypt,egypt_governorates_2026-12-09.html,2,16
+Monufia,2499,965,4743341,1898.0,4920.0,Shibin El Kom,Delta,egypt_governorates_2026-12-09.html,2,17
+New Valley,440098,169923,324600,0.7,1.8,Kharga Oasis,Asyut,egypt_governorates_2026-12-09.html,2,18
+North Sinai,28992,11194,544494,19.0,49.0,Arish,Suez Canal,egypt_governorates_2026-12-09.html,2,19
+Port Said,1345,519,835193,621.0,1610.0,Port Said,Suez Canal,egypt_governorates_2026-12-09.html,2,20
+Qalyubiyya,1124,434,6137896,5461.0,14140.0,Banha,Greater Cairo,egypt_governorates_2026-12-09.html,2,21
+Qena,10798,4169,3651215,338.0,880.0,Qena,South Upper Egypt,egypt_governorates_2026-12-09.html,2,22
+Red Sea,119099,45984,409394,3.0,7.8,Hurghada,South Upper Egypt,egypt_governorates_2026-12-09.html,2,23
+Sharqia,4911,1896,8032683,1636.0,4240.0,Zagazig,Suez Canal,egypt_governorates_2026-12-09.html,2,24
+Sohag,11022,4256,5714903,518.0,1340.0,Sohag,South Upper Egypt,egypt_governorates_2026-12-09.html,2,25
+South Sinai,31272,12074,145934,5.0,13.0,El Tor,Suez Canal,egypt_governorates_2026-12-09.html,2,26
+Suez,9002,3476,843385,94.0,240.0,Suez,Suez Canal,egypt_governorates_2026-12-09.html,2,27

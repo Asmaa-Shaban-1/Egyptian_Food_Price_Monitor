@@ -1,0 +1,23 @@
+country,country_code,indicator,indicator_code,year,value,source_file,source_record_index,is_missing_value
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2015,10.370490343517,inflation_2015_2026_page_1.json,10,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2016,13.8136062148289,inflation_2015_2026_page_1.json,9,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2017,29.5066083940038,inflation_2015_2026_page_1.json,8,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2018,14.4014657807421,inflation_2015_2026_page_1.json,7,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2019,9.15279959324803,inflation_2015_2026_page_1.json,6,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2020,5.04493288977538,inflation_2015_2026_page_1.json,5,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2021,5.21404940513042,inflation_2015_2026_page_1.json,4,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2022,13.8956609775177,inflation_2015_2026_page_1.json,3,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2023,33.8847763115546,inflation_2015_2026_page_1.json,2,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2024,28.2705899322082,inflation_2015_2026_page_1.json,1,False
+"Egypt, Arab Rep.",EGY,"Inflation, consumer prices (annual %)",FP.CPI.TOTL.ZG,2025,14.0735136645933,inflation_2015_2026_page_1.json,0,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2015,7.69125833333333,exchange_rate_2015_2026_page_1.json,10,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2016,10.0254007885464,exchange_rate_2015_2026_page_1.json,9,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2017,17.7825335150635,exchange_rate_2015_2026_page_1.json,8,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2018,17.7672904218106,exchange_rate_2015_2026_page_1.json,7,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2019,16.7705818428763,exchange_rate_2015_2026_page_1.json,6,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2020,15.7591729166666,exchange_rate_2015_2026_page_1.json,5,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2021,15.6445272777113,exchange_rate_2015_2026_page_1.json,4,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2022,19.1604397412204,exchange_rate_2015_2026_page_1.json,3,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2023,30.626413698031,exchange_rate_2015_2026_page_1.json,2,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2024,45.29926,exchange_rate_2015_2026_page_1.json,1,False
+"Egypt, Arab Rep.",EGY,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,2025,49.2277558333333,exchange_rate_2015_2026_page_1.json,0,False

@@ -1,0 +1,685 @@
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:27:35 UTC | INFO | END-TO-END DATA WRANGLING PIPELINE
+2026-12-09 01:27:35 UTC | INFO | Execution mode: OFFLINE
+2026-12-09 01:27:35 UTC | INFO | Total stages: 10
+2026-12-09 01:27:35 UTC | INFO | Log file: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\logs\pipeline_20261209_012735_168120_UTC.log
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | STARTING: Source Discovery
+2026-12-09 01:27:35 UTC | INFO | Script: discovery.py
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:27:35 UTC | INFO | STAGE 1: DISCOVERY
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | Source: FAO
+2026-12-09 01:27:35 UTC | INFO | Name: Food Price Monitoring and Analysis
+2026-12-09 01:27:35 UTC | INFO | Type: Downloadable File
+2026-12-09 01:27:35 UTC | INFO | URL: https://www.fao.org/giews/food-prices/price-tool/en/
+2026-12-09 01:27:35 UTC | INFO | Data: Monthly food prices in Egypt
+2026-12-09 01:27:35 UTC | INFO | Known Issues:
+2026-12-09 01:27:35 UTC | INFO | - Description rows above the data
+2026-12-09 01:27:35 UTC | INFO | - Different measurement units
+2026-12-09 01:27:35 UTC | INFO | - Missing months
+2026-12-09 01:27:35 UTC | INFO | - Different markets and price types
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | Source: World Bank
+2026-12-09 01:27:35 UTC | INFO | Name: World Bank Indicators API
+2026-12-09 01:27:35 UTC | INFO | Type: API
+2026-12-09 01:27:35 UTC | INFO | URL: https://api.worldbank.org/v2/
+2026-12-09 01:27:35 UTC | INFO | Data: Inflation and exchange rate indicators
+2026-12-09 01:27:35 UTC | INFO | Known Issues:
+2026-12-09 01:27:35 UTC | INFO | - Paginated results
+2026-12-09 01:27:35 UTC | INFO | - Nested response values
+2026-12-09 01:27:35 UTC | INFO | - Missing values in recent years
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | Source: Wikipedia
+2026-12-09 01:27:35 UTC | INFO | Name: Subdivisions of Egypt
+2026-12-09 01:27:35 UTC | INFO | Type: Web Scraping
+2026-12-09 01:27:35 UTC | INFO | URL: https://en.wikipedia.org/wiki/Subdivisions_of_Egypt
+2026-12-09 01:27:35 UTC | INFO | Data: Egyptian governorates and population
+2026-12-09 01:27:35 UTC | INFO | Known Issues:
+2026-12-09 01:27:35 UTC | INFO | - Footnote markers
+2026-12-09 01:27:35 UTC | INFO | - Population values contain commas
+2026-12-09 01:27:35 UTC | INFO | - Different governorate name spellings
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | SOURCE EVALUATION
+2026-12-09 01:27:35 UTC | INFO | ============================================================
+2026-12-09 01:27:35 UTC | INFO | Source: FAO
+2026-12-09 01:27:35 UTC | INFO | Reliability: High
+2026-12-09 01:27:35 UTC | INFO | Readability: Medium
+2026-12-09 01:27:35 UTC | INFO | Cleanliness: Medium
+2026-12-09 01:27:35 UTC | INFO | Longevity: Medium
+2026-12-09 01:27:35 UTC | INFO | Source: World Bank
+2026-12-09 01:27:35 UTC | INFO | Reliability: High
+2026-12-09 01:27:35 UTC | INFO | Readability: Medium
+2026-12-09 01:27:35 UTC | INFO | Cleanliness: Medium
+2026-12-09 01:27:35 UTC | INFO | Longevity: High
+2026-12-09 01:27:35 UTC | INFO | Source: Wikipedia
+2026-12-09 01:27:35 UTC | INFO | Reliability: Medium
+2026-12-09 01:27:35 UTC | INFO | Readability: Medium
+2026-12-09 01:27:35 UTC | INFO | Cleanliness: Medium
+2026-12-09 01:27:35 UTC | INFO | Longevity: Medium
+2026-12-09 01:27:36 UTC | INFO | ============================================================
+2026-12-09 01:27:36 UTC | INFO | DISCOVERY STAGE COMPLETED SUCCESSFULLY!
+2026-12-09 01:27:36 UTC | INFO | ============================================================
+2026-12-09 01:27:36 UTC | INFO | Source evaluation report created successfully!
+2026-12-09 01:27:36 UTC | INFO | Report location: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\reports\source_evaluation.md
+2026-12-09 01:27:36 UTC | INFO | COMPLETED: Source Discovery | Duration: 0.87 seconds
+2026-12-09 01:27:36 UTC | INFO | ============================================================
+2026-12-09 01:27:36 UTC | INFO | STARTING: Data Ingestion
+2026-12-09 01:27:36 UTC | INFO | Script: ingestion.py
+2026-12-09 01:27:37 UTC | INFO | ============================================================
+2026-12-09 01:27:37 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:27:37 UTC | INFO | STAGE 2: DATA INGESTION
+2026-12-09 01:27:37 UTC | INFO | ============================================================
+2026-12-09 01:27:37 UTC | INFO | Manifest hash verification passed: 21 files.
+2026-12-09 01:27:37 UTC | INFO | {
+2026-12-09 01:27:37 UTC | INFO |   "status": "PASSED",
+2026-12-09 01:27:37 UTC | INFO |   "mode": "OFFLINE",
+2026-12-09 01:27:37 UTC | INFO |   "checked_at_utc": "2026-12-09T01:27:37.551400+00:00",
+2026-12-09 01:27:37 UTC | INFO |   "snapshot": "data/raw/fao_api/2026-12-09",
+2026-12-09 01:27:37 UTC | INFO |   "series_count": 13,
+2026-12-09 01:27:37 UTC | INFO |   "compared_original_rows": 1482,
+2026-12-09 01:27:37 UTC | INFO |   "failing_rows": 0,
+2026-12-09 01:27:37 UTC | INFO |   "method": "Exact series metadata match, then original chart date/price versus public API date/price",
+2026-12-09 01:27:37 UTC | INFO |   "provenance": "Original manual exports retained; remote API responses are independently downloaded by code",
+2026-12-09 01:27:37 UTC | INFO |   "api_docs": "https://fpma-documentation.web.app/docs/api-docs/series-price/",
+2026-12-09 01:27:37 UTC | INFO |   "candidate_manifest": "reports/fao_download_manifest.csv"
+2026-12-09 01:27:37 UTC | INFO | }
+2026-12-09 01:27:37 UTC | INFO | ============================================================
+2026-12-09 01:27:37 UTC | INFO | FAO DATA INGESTION
+2026-12-09 01:27:37 UTC | INFO | ============================================================
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (Bananas).csv: 73 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (Beef meat).csv: 133 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (Chicken).csv: 118 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (EGGS).csv: 73 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (Milk).csv: 118 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (onions).csv: 66 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (potatoes).csv: 142 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (Rice (packaged)).csv: 118 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (Rice (unpackaged).csv: 142 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (sugar).csv: 142 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (tomatoes).csv: 142 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (wheat (flour)).csv: 142 rows
+2026-12-09 01:27:37 UTC | INFO | Filename_Wed_Dec_09_2026 (wheat).csv: 73 rows
+2026-12-09 01:27:37 UTC | INFO | Total FAO files: 13
+2026-12-09 01:27:37 UTC | INFO | Total FAO series: 13
+2026-12-09 01:27:37 UTC | INFO | Total FAO rows: 1482
+2026-12-09 01:27:37 UTC | INFO | ============================================================
+2026-12-09 01:27:37 UTC | INFO | WORLD BANK API
+2026-12-09 01:27:37 UTC | INFO | ============================================================
+2026-12-09 01:27:37 UTC | INFO | Collecting inflation
+2026-12-09 01:27:37 UTC | INFO | Using cached page 1; original per_page=20
+2026-12-09 01:27:37 UTC | INFO | Page 1/1: 11 records
+2026-12-09 01:27:37 UTC | INFO | Total inflation rows: 11
+2026-12-09 01:27:37 UTC | INFO | Collecting exchange_rate
+2026-12-09 01:27:37 UTC | INFO | Using cached page 1; original per_page=20
+2026-12-09 01:27:37 UTC | INFO | Page 1/1: 11 records
+2026-12-09 01:27:37 UTC | INFO | Total exchange_rate rows: 11
+2026-12-09 01:27:37 UTC | INFO | ============================================================
+2026-12-09 01:27:37 UTC | INFO | WIKIPEDIA DATA
+2026-12-09 01:27:37 UTC | INFO | ============================================================
+2026-12-09 01:27:37 UTC | INFO | Using cached Wikipedia page.
+2026-12-09 01:27:38 UTC | INFO | HTML tables found: 19
+2026-12-09 01:27:38 UTC | INFO | Wikipedia page saved successfully.
+2026-12-09 01:27:38 UTC | INFO | Manifest hash verification passed: 21 files.
+2026-12-09 01:27:38 UTC | INFO | ============================================================
+2026-12-09 01:27:38 UTC | INFO | INGESTION COMPLETED SUCCESSFULLY!
+2026-12-09 01:27:38 UTC | INFO | ============================================================
+2026-12-09 01:27:38 UTC | INFO | Manifest: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\data\raw\MANIFEST.csv
+2026-12-09 01:27:38 UTC | INFO | COMPLETED: Data Ingestion | Duration: 2.07 seconds
+2026-12-09 01:27:38 UTC | INFO | ============================================================
+2026-12-09 01:27:38 UTC | INFO | STARTING: Data Profiling
+2026-12-09 01:27:38 UTC | INFO | Script: profiling.py
+2026-12-09 01:27:51 UTC | INFO | ============================================================
+2026-12-09 01:27:51 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:27:51 UTC | INFO | STAGE 3: DATA PROFILING
+2026-12-09 01:27:51 UTC | INFO | ============================================================
+2026-12-09 01:27:51 UTC | INFO | Loading FAO data...
+2026-12-09 01:27:51 UTC | INFO | FAO shape: (1482, 6)
+2026-12-09 01:27:51 UTC | INFO | Loading World Bank data...
+2026-12-09 01:27:51 UTC | INFO | World Bank shape: (22, 8)
+2026-12-09 01:27:51 UTC | INFO | Loading Wikipedia data...
+2026-12-09 01:27:51 UTC | INFO | Total HTML tables: 19
+2026-12-09 01:27:52 UTC | INFO | Selected table: 2
+2026-12-09 01:27:52 UTC | INFO | Wikipedia shape: (28, 11)
+2026-12-09 01:27:52 UTC | INFO | Columns: ['Governorates[25][26] Name Name', 'Governorates[25][26] Area km2', 'Governorates[25][26] Area sq\xa0mi', 'Governorates[25][26] Population (Nov. 2023 estimate) Population (Nov. 2023 estimate)', 'Governorates[25][26] Density (Nov. 2023) per km2', 'Governorates[25][26] Density (Nov. 2023) per sq\xa0mi', 'Governorates[25][26] Capital Capital', 'Governorates[25][26] Economic Region Economic Region', 'source_file', 'source_table', 'source_row']
+2026-12-09 01:27:52 UTC | INFO | ============================================================
+2026-12-09 01:27:52 UTC | INFO | FAO DATA PROFILE
+2026-12-09 01:27:52 UTC | INFO | ============================================================
+2026-12-09 01:27:52 UTC | INFO | Rows: 1482
+2026-12-09 01:27:52 UTC | INFO | Columns: 6
+2026-12-09 01:27:52 UTC | INFO | Column Profile:
+2026-12-09 01:27:52 UTC | INFO |                   Data Type  Missing Values  Missing Percentage  Unique Values
+2026-12-09 01:27:52 UTC | INFO | Date                    str               0                0.00            142
+2026-12-09 01:27:52 UTC | INFO | iso3_country_code   float64            1482              100.00              0
+2026-12-09 01:27:52 UTC | INFO | source_row            int64               0                0.00            142
+2026-12-09 01:27:52 UTC | INFO | series_name             str               0                0.00             13
+2026-12-09 01:27:52 UTC | INFO | price               float64              30                2.02            990
+2026-12-09 01:27:52 UTC | INFO | source_file             str               0                0.00             13
+2026-12-09 01:27:52 UTC | INFO | Duplicate rows: 0
+2026-12-09 01:27:52 UTC | INFO | Duplicate keys: 0
+2026-12-09 01:27:52 UTC | INFO | ============================================================
+2026-12-09 01:27:52 UTC | INFO | WORLD BANK DATA PROFILE
+2026-12-09 01:27:52 UTC | INFO | ============================================================
+2026-12-09 01:27:52 UTC | INFO | Rows: 22
+2026-12-09 01:27:52 UTC | INFO | Columns: 8
+2026-12-09 01:27:52 UTC | INFO | Column Profile:
+2026-12-09 01:27:52 UTC | INFO |                     Data Type  Missing Values  Missing Percentage  Unique Values
+2026-12-09 01:27:52 UTC | INFO | country                   str               0                 0.0              1
+2026-12-09 01:27:52 UTC | INFO | country_code              str               0                 0.0              1
+2026-12-09 01:27:52 UTC | INFO | indicator                 str               0                 0.0              2
+2026-12-09 01:27:52 UTC | INFO | indicator_code            str               0                 0.0              2
+2026-12-09 01:27:52 UTC | INFO | year                      str               0                 0.0             11
+2026-12-09 01:27:52 UTC | INFO | value                 float64               0                 0.0             22
+2026-12-09 01:27:52 UTC | INFO | source_file               str               0                 0.0              2
+2026-12-09 01:27:52 UTC | INFO | source_record_index     int64               0                 0.0             11
+2026-12-09 01:27:52 UTC | INFO | Duplicate rows: 0
+2026-12-09 01:27:52 UTC | INFO | Duplicate keys: 0
+2026-12-09 01:27:52 UTC | INFO | ============================================================
+2026-12-09 01:27:52 UTC | INFO | WIKIPEDIA DATA PROFILE
+2026-12-09 01:27:52 UTC | INFO | ============================================================
+2026-12-09 01:27:52 UTC | INFO | Rows: 28
+2026-12-09 01:27:52 UTC | INFO | Columns: 11
+2026-12-09 01:27:52 UTC | INFO | Column Profile:
+2026-12-09 01:27:52 UTC | INFO |                                                                                      Data Type  Missing Values  Missing Percentage  Unique Values
+2026-12-09 01:27:52 UTC | INFO | Governorates[25][26] Name Name                                                             str               0                0.00             28
+2026-12-09 01:27:52 UTC | INFO | Governorates[25][26] Area km2                                                            int64               0                0.00             28
+2026-12-09 01:27:52 UTC | INFO | Governorates[25][26] Area sq mi                                                          int64               0                0.00             28
+2026-12-09 01:27:52 UTC | INFO | Governorates[25][26] Population (Nov. 2023 estimate) Population (Nov. 2023 estimate)     int64               0                0.00             28
+2026-12-09 01:27:52 UTC | INFO | Governorates[25][26] Density (Nov. 2023) per km2                                       float64               0                0.00             26
+2026-12-09 01:27:52 UTC | INFO | Governorates[25][26] Density (Nov. 2023) per sq mi                                     float64               0                0.00             26
+2026-12-09 01:27:52 UTC | INFO | Governorates[25][26] Capital Capital                                                       str               0                0.00             27
+2026-12-09 01:27:52 UTC | INFO | Governorates[25][26] Economic Region Economic Region                                       str               1                3.57              7
+2026-12-09 01:27:52 UTC | INFO | source_file                                                                                str               0                0.00              1
+2026-12-09 01:27:52 UTC | INFO | source_table                                                                             int64               0                0.00              1
+2026-12-09 01:27:52 UTC | INFO | source_row                                                                               int64               0                0.00             28
+2026-12-09 01:27:52 UTC | INFO | Duplicate rows: 0
+2026-12-09 01:27:52 UTC | INFO | Duplicate keys: 0
+2026-12-09 01:27:52 UTC | INFO | FAO Price Statistics:
+2026-12-09 01:27:52 UTC | INFO |                                                             count  minimum  maximum    mean  median     std
+2026-12-09 01:27:52 UTC | INFO | series_name
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Bananas, EGP/Kg               69    10.03    40.70   21.49   15.95   10.23
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Beef meat, EGP/Kg            132    82.40   453.04  222.08  148.99  123.48
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Chicken, EGP/1 unit          117    43.00   150.53   79.78   50.00   40.82
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Eggs, EGP/1 unit              69     1.56     6.03    3.91    4.08    1.53
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Milk, EGP/Liter              118     9.75    36.38   19.98   14.71    8.55
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Onions, EGP/Kg                57     4.12    35.85   15.77   15.40    7.51
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Potatoes, EGP/Kg             140     2.30    26.29    9.61    8.27    5.33
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg      118    10.25    41.89   24.01   17.28   11.03
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg    141     3.90    33.60   15.35    9.96    9.55
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Sugar, EGP/Kg                141     5.00    46.10   20.62   14.01   13.05
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Tomatoes, EGP/Kg             140     2.50    33.70    8.48    6.85    5.87
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg        141     3.93    26.65   11.93    7.66    7.41
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Wheat, EGP/Kg                 69     7.03    29.64   20.73   23.25    7.96
+2026-12-09 01:27:52 UTC | INFO | Invalid numeric prices: 0
+2026-12-09 01:27:52 UTC | INFO | Non-positive prices: 0
+2026-12-09 01:27:52 UTC | INFO | Invalid dates: 0
+2026-12-09 01:27:52 UTC | INFO | Potential Outliers:
+2026-12-09 01:27:52 UTC | INFO |                                                series_name      Q1       Q3      IQR  lower_bound  upper_bound  outlier_count
+2026-12-09 01:27:52 UTC | INFO |           Egypt, RETAIL, National Average, Bananas, EGP/Kg  13.500  31.1500  17.6500    -12.97500     57.62500              0
+2026-12-09 01:27:52 UTC | INFO |         Egypt, RETAIL, National Average, Beef meat, EGP/Kg 135.180 349.4700 214.2900   -186.25500    670.90500              0
+2026-12-09 01:27:52 UTC | INFO |       Egypt, RETAIL, National Average, Chicken, EGP/1 unit  46.850 129.5700  82.7200    -77.23000    253.65000              0
+2026-12-09 01:27:52 UTC | INFO |          Egypt, RETAIL, National Average, Eggs, EGP/1 unit   2.270   5.0500   2.7800     -1.90000      9.22000              0
+2026-12-09 01:27:52 UTC | INFO |           Egypt, RETAIL, National Average, Milk, EGP/Liter  14.000  29.9700  15.9700     -9.95500     53.92500              0
+2026-12-09 01:27:52 UTC | INFO |            Egypt, RETAIL, National Average, Onions, EGP/Kg  13.180  19.4300   6.2500      3.80500     28.80500              5
+2026-12-09 01:27:52 UTC | INFO |          Egypt, RETAIL, National Average, Potatoes, EGP/Kg   5.975  11.7225   5.7475     -2.64625     20.34375              9
+2026-12-09 01:27:52 UTC | INFO |   Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg  16.270  37.9625  21.6925    -16.26875     70.50125              0
+2026-12-09 01:27:52 UTC | INFO | Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg   7.800  28.0900  20.2900    -22.63500     58.52500              0
+2026-12-09 01:27:52 UTC | INFO |             Egypt, RETAIL, National Average, Sugar, EGP/Kg  13.920  38.9900  25.0700    -23.68500     76.59500              0
+2026-12-09 01:27:52 UTC | INFO |          Egypt, RETAIL, National Average, Tomatoes, EGP/Kg   4.635   9.1825   4.5475     -2.18625     16.00375             13
+2026-12-09 01:27:52 UTC | INFO |     Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg   6.670  19.9200  13.2500    -13.20500     39.79500              0
+2026-12-09 01:27:52 UTC | INFO |             Egypt, RETAIL, National Average, Wheat, EGP/Kg  12.560  27.2100  14.6500     -9.41500     49.18500              0
+2026-12-09 01:27:55 UTC | INFO | Profiling figures saved successfully.
+2026-12-09 01:27:55 UTC | INFO | Data quality report created successfully.
+2026-12-09 01:27:55 UTC | INFO | Report: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\reports\data_quality_report.md
+2026-12-09 01:27:55 UTC | INFO | ============================================================
+2026-12-09 01:27:55 UTC | INFO | DATA PROFILING COMPLETED SUCCESSFULLY!
+2026-12-09 01:27:55 UTC | INFO | ============================================================
+2026-12-09 01:27:56 UTC | INFO | COMPLETED: Data Profiling | Duration: 18.07 seconds
+2026-12-09 01:27:56 UTC | INFO | ============================================================
+2026-12-09 01:27:56 UTC | INFO | STARTING: Data Cleaning
+2026-12-09 01:27:56 UTC | INFO | Script: cleaning.py
+2026-12-09 01:27:58 UTC | INFO | ============================================================
+2026-12-09 01:27:58 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:27:58 UTC | INFO | STAGE 4: DATA CLEANING
+2026-12-09 01:27:58 UTC | INFO | ============================================================
+2026-12-09 01:27:58 UTC | INFO | ============================================================
+2026-12-09 01:27:58 UTC | INFO | CLEANING FAO DATA
+2026-12-09 01:27:58 UTC | INFO | ============================================================
+2026-12-09 01:27:58 UTC | INFO | Original rows: 1482
+2026-12-09 01:27:58 UTC | INFO | Country codes filled: 1482
+2026-12-09 01:27:58 UTC | INFO | Invalid dates rejected: 0
+2026-12-09 01:27:58 UTC | INFO | Non-positive prices rejected: 0
+2026-12-09 01:27:58 UTC | INFO | Missing prices preserved: 30
+2026-12-09 01:27:58 UTC | INFO | Duplicate rows removed: 0
+2026-12-09 01:27:58 UTC | INFO | Potential outliers flagged: 27
+2026-12-09 01:27:58 UTC | INFO | FAO cleaned rows: 1482
+2026-12-09 01:27:58 UTC | INFO | FAO rejected rows: 0
+2026-12-09 01:27:58 UTC | INFO | FAO row reconciliation: PASSED
+2026-12-09 01:27:58 UTC | INFO | ============================================================
+2026-12-09 01:27:58 UTC | INFO | CLEANING WORLD BANK DATA
+2026-12-09 01:27:58 UTC | INFO | ============================================================
+2026-12-09 01:27:58 UTC | INFO | World Bank cleaned rows: 22
+2026-12-09 01:27:58 UTC | INFO | World Bank rejected rows: 0
+2026-12-09 01:27:58 UTC | INFO | Available years: [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+2026-12-09 01:27:58 UTC | INFO | World Bank row reconciliation: PASSED
+2026-12-09 01:27:58 UTC | INFO | ============================================================
+2026-12-09 01:27:58 UTC | INFO | CLEANING WIKIPEDIA DATA
+2026-12-09 01:27:58 UTC | INFO | ============================================================
+2026-12-09 01:27:59 UTC | INFO | Total rows identified: ['Total']
+2026-12-09 01:27:59 UTC | INFO | Wikipedia cleaned rows: 27
+2026-12-09 01:27:59 UTC | INFO | Wikipedia rejected rows: 1
+2026-12-09 01:27:59 UTC | INFO | Wikipedia row reconciliation: PASSED
+2026-12-09 01:27:59 UTC | INFO | Cleaning changelog saved.
+2026-12-09 01:27:59 UTC | INFO | Row-level cleaning trace saved.
+2026-12-09 01:27:59 UTC | INFO | Cleaning summary saved.
+2026-12-09 01:27:59 UTC | INFO | ============================================================
+2026-12-09 01:27:59 UTC | INFO | DATA CLEANING COMPLETED SUCCESSFULLY!
+2026-12-09 01:27:59 UTC | INFO | ============================================================
+2026-12-09 01:27:59 UTC | INFO | COMPLETED: Data Cleaning | Duration: 3.03 seconds
+2026-12-09 01:27:59 UTC | INFO | ============================================================
+2026-12-09 01:27:59 UTC | INFO | STARTING: Text Processing
+2026-12-09 01:27:59 UTC | INFO | Script: text_processing.py
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:28:01 UTC | INFO | STAGE 5: TEXT PROCESSING
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | TEXT PROCESSING TESTS
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | Normalize Al-Giza : PASSED
+2026-12-09 01:28:01 UTC | INFO | Normalize El Giza : PASSED
+2026-12-09 01:28:01 UTC | INFO | Remove Governorate : PASSED
+2026-12-09 01:28:01 UTC | INFO | Remove footnotes : PASSED
+2026-12-09 01:28:01 UTC | INFO | Normalize Arabic letters : PASSED
+2026-12-09 01:28:01 UTC | INFO | Identify National Average : PASSED
+2026-12-09 01:28:01 UTC | INFO | Extract commodity : PASSED
+2026-12-09 01:28:01 UTC | INFO | Extract currency : PASSED
+2026-12-09 01:28:01 UTC | INFO | Extract price type : PASSED
+2026-12-09 01:28:01 UTC | INFO | Normalize kg : PASSED
+2026-12-09 01:28:01 UTC | INFO | Convert price per gram to price per kg : PASSED
+2026-12-09 01:28:01 UTC | INFO | Convert price per tonne to price per kg : PASSED
+2026-12-09 01:28:01 UTC | INFO | Similarity score identical names : PASSED
+2026-12-09 01:28:01 UTC | INFO | All text processing tests passed.
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | PROCESSING FAO SERIES NAMES
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | Original rows: 1482
+2026-12-09 01:28:01 UTC | INFO | Processed rows: 1482
+2026-12-09 01:28:01 UTC | INFO | Unique series: 13
+2026-12-09 01:28:01 UTC | INFO | Unique commodities: 13
+2026-12-09 01:28:01 UTC | INFO | National records: 1482
+2026-12-09 01:28:01 UTC | INFO | Missing prices: 30
+2026-12-09 01:28:01 UTC | INFO | Numerical unit conversions: 0
+2026-12-09 01:28:01 UTC | INFO | Series name breakdown:
+2026-12-09 01:28:01 UTC | INFO | country price_type           market         commodity currency   unit                                                series_name
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average           Bananas      EGP     Kg           Egypt, RETAIL, National Average, Bananas, EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average         Beef meat      EGP     Kg         Egypt, RETAIL, National Average, Beef meat, EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average           Chicken      EGP 1 unit       Egypt, RETAIL, National Average, Chicken, EGP/1 unit
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average              Eggs      EGP 1 unit          Egypt, RETAIL, National Average, Eggs, EGP/1 unit
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average              Milk      EGP  Liter           Egypt, RETAIL, National Average, Milk, EGP/Liter
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average            Onions      EGP     Kg            Egypt, RETAIL, National Average, Onions, EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average          Potatoes      EGP     Kg          Egypt, RETAIL, National Average, Potatoes, EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average   Rice (packaged)      EGP     Kg   Egypt, RETAIL, National Average, Rice (packaged), EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average Rice (unpackaged)      EGP     Kg Egypt, RETAIL, National Average, Rice (unpackaged), EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average             Sugar      EGP     Kg             Egypt, RETAIL, National Average, Sugar, EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average          Tomatoes      EGP     Kg          Egypt, RETAIL, National Average, Tomatoes, EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average     Wheat (flour)      EGP     Kg     Egypt, RETAIL, National Average, Wheat (flour), EGP/Kg
+2026-12-09 01:28:01 UTC | INFO |   Egypt     RETAIL National Average             Wheat      EGP     Kg             Egypt, RETAIL, National Average, Wheat, EGP/Kg
+2026-12-09 01:28:01 UTC | INFO | Unit conversion table:
+2026-12-09 01:28:01 UTC | INFO |         commodity original_unit standard_unit  conversion_factor
+2026-12-09 01:28:01 UTC | INFO |           Bananas            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO |         Beef meat            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO |           Chicken        1 unit          unit                  1
+2026-12-09 01:28:01 UTC | INFO |              Eggs        1 unit          unit                  1
+2026-12-09 01:28:01 UTC | INFO |              Milk         Liter         liter                  1
+2026-12-09 01:28:01 UTC | INFO |            Onions            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO |          Potatoes            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO |   Rice (packaged)            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO | Rice (unpackaged)            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO |             Sugar            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO |          Tomatoes            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO |             Wheat            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO |     Wheat (flour)            Kg            kg                  1
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | NORMALIZING GOVERNORATE NAMES
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | Governorates: 27
+2026-12-09 01:28:01 UTC | INFO |    governorate governorate_normalized
+2026-12-09 01:28:01 UTC | INFO |     Alexandria             alexandria
+2026-12-09 01:28:01 UTC | INFO |          Aswan                  aswan
+2026-12-09 01:28:01 UTC | INFO |          Asyut                  asyut
+2026-12-09 01:28:01 UTC | INFO |        Beheira                beheira
+2026-12-09 01:28:01 UTC | INFO |      Beni Suef              beni suef
+2026-12-09 01:28:01 UTC | INFO |          Cairo                  cairo
+2026-12-09 01:28:01 UTC | INFO |       Dakahlia               dakahlia
+2026-12-09 01:28:01 UTC | INFO |       Damietta               damietta
+2026-12-09 01:28:01 UTC | INFO |         Faiyum                 faiyum
+2026-12-09 01:28:01 UTC | INFO |        Gharbia                gharbia
+2026-12-09 01:28:01 UTC | INFO |           Giza                   giza
+2026-12-09 01:28:01 UTC | INFO |       Ismailia               ismailia
+2026-12-09 01:28:01 UTC | INFO | Kafr El Sheikh         kafr el sheikh
+2026-12-09 01:28:01 UTC | INFO |          Luxor                  luxor
+2026-12-09 01:28:01 UTC | INFO |        Matrouh                matrouh
+2026-12-09 01:28:01 UTC | INFO |          Minya                  minya
+2026-12-09 01:28:01 UTC | INFO |        Monufia                monufia
+2026-12-09 01:28:01 UTC | INFO |     New Valley             new valley
+2026-12-09 01:28:01 UTC | INFO |    North Sinai            north sinai
+2026-12-09 01:28:01 UTC | INFO |      Port Said              port said
+2026-12-09 01:28:01 UTC | INFO |     Qalyubiyya             qalyubiyya
+2026-12-09 01:28:01 UTC | INFO |           Qena                   qena
+2026-12-09 01:28:01 UTC | INFO |        Red Sea                red sea
+2026-12-09 01:28:01 UTC | INFO |        Sharqia                sharqia
+2026-12-09 01:28:01 UTC | INFO |          Sohag                  sohag
+2026-12-09 01:28:01 UTC | INFO |    South Sinai            south sinai
+2026-12-09 01:28:01 UTC | INFO |           Suez                   suez
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | MARKET MATCHING
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO |           market market_normalized matched_governorate similarity_score match_method  review_required
+2026-12-09 01:28:01 UTC | INFO | National Average          national            national             None     national            False
+2026-12-09 01:28:01 UTC | INFO | Markets requiring review: 0
+2026-12-09 01:28:01 UTC | INFO | Text processing report created successfully.
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | TEXT PROCESSING COMPLETED SUCCESSFULLY!
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | COMPLETED: Text Processing | Duration: 2.71 seconds
+2026-12-09 01:28:01 UTC | INFO | ============================================================
+2026-12-09 01:28:01 UTC | INFO | STARTING: Data Transformation
+2026-12-09 01:28:01 UTC | INFO | Script: transformation.py
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:28:04 UTC | INFO | STAGE 6: DATA TRANSFORMATION
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | Loading text-processed FAO data...
+2026-12-09 01:28:04 UTC | INFO | Input rows: 1482
+2026-12-09 01:28:04 UTC | INFO | Input columns: 23
+2026-12-09 01:28:04 UTC | INFO | Date transformation completed.
+2026-12-09 01:28:04 UTC | INFO | First month: 2015-01
+2026-12-09 01:28:04 UTC | INFO | Last month: 2026-10
+2026-12-09 01:28:04 UTC | INFO | Unique months: 142
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | MONTHLY PRICE AGGREGATION
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | Original records: 1482
+2026-12-09 01:28:04 UTC | INFO | Monthly records: 1482
+2026-12-09 01:28:04 UTC | INFO | Total observations: 1482
+2026-12-09 01:28:04 UTC | INFO | Missing monthly prices: 30
+2026-12-09 01:28:04 UTC | INFO | Aggregation reconciliation: PASSED
+2026-12-09 01:28:04 UTC | INFO | Monthly source trace saved.
+2026-12-09 01:28:04 UTC | INFO | Traceable source rows: 1482
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | YEAR-OVER-YEAR PRICE CHANGE
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | Rows before YoY merge: 1482
+2026-12-09 01:28:04 UTC | INFO | Rows after YoY merge: 1482
+2026-12-09 01:28:04 UTC | INFO | Available YoY calculations: 1293
+2026-12-09 01:28:04 UTC | INFO | Unavailable YoY calculations: 189
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | CREATING MONTHLY PIVOT TABLE
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | Pivot shape: (142, 17)
+2026-12-09 01:28:04 UTC | INFO | Pivot sample:
+2026-12-09 01:28:04 UTC | INFO | iso3_country_code market_normalized price_type   month  Bananas  Beef meat  Chicken  Eggs  Milk  Onions  Potatoes  Rice (packaged)  Rice (unpackaged)  Sugar  Tomatoes  Wheat  Wheat (flour)
+2026-12-09 01:28:04 UTC | INFO |               EGY          national     RETAIL 2015-01      NaN        NaN      NaN   NaN   NaN     NaN       2.9              NaN                3.9    5.5       2.5    NaN            4.2
+2026-12-09 01:28:04 UTC | INFO |               EGY          national     RETAIL 2015-02      NaN        NaN      NaN   NaN   NaN     NaN       2.3              NaN                3.9    5.5       2.5    NaN            4.0
+2026-12-09 01:28:04 UTC | INFO |               EGY          national     RETAIL 2015-03      NaN        NaN      NaN   NaN   NaN     NaN       NaN              NaN                NaN    NaN       NaN    NaN            NaN
+2026-12-09 01:28:04 UTC | INFO |               EGY          national     RETAIL 2015-04      NaN        NaN      NaN   NaN   NaN     NaN       3.3              NaN                4.0    5.2       3.7    NaN            4.1
+2026-12-09 01:28:04 UTC | INFO |               EGY          national     RETAIL 2015-05      NaN        NaN      NaN   NaN   NaN     NaN       3.0              NaN                4.1    5.7       4.9    NaN            4.0
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | WORLD BANK TRANSFORMATION
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | Original indicator rows: 22
+2026-12-09 01:28:04 UTC | INFO | Transformed yearly rows: 11
+2026-12-09 01:28:04 UTC | INFO | Yearly indicators:
+2026-12-09 01:28:04 UTC | INFO | iso3_country_code  year  exchange_rate_egp_per_usd  inflation_pct
+2026-12-09 01:28:04 UTC | INFO |               EGY  2015                   7.691258      10.370490
+2026-12-09 01:28:04 UTC | INFO |               EGY  2016                  10.025401      13.813606
+2026-12-09 01:28:04 UTC | INFO |               EGY  2017                  17.782534      29.506608
+2026-12-09 01:28:04 UTC | INFO |               EGY  2018                  17.767290      14.401466
+2026-12-09 01:28:04 UTC | INFO |               EGY  2019                  16.770582       9.152800
+2026-12-09 01:28:04 UTC | INFO |               EGY  2020                  15.759173       5.044933
+2026-12-09 01:28:04 UTC | INFO |               EGY  2021                  15.644527       5.214049
+2026-12-09 01:28:04 UTC | INFO |               EGY  2022                  19.160440      13.895661
+2026-12-09 01:28:04 UTC | INFO |               EGY  2023                  30.626414      33.884776
+2026-12-09 01:28:04 UTC | INFO |               EGY  2024                  45.299260      28.270590
+2026-12-09 01:28:04 UTC | INFO |               EGY  2025                  49.227756      14.073514
+2026-12-09 01:28:04 UTC | INFO | Latest month: 2026-10
+2026-12-09 01:28:04 UTC | INFO | Latest month YoY summary:
+2026-12-09 01:28:04 UTC | INFO |   month         commodity market_normalized price_type standard_unit  median_price  previous_year_price  yoy_change_pct
+2026-12-09 01:28:04 UTC | INFO | 2026-10          Potatoes          national     RETAIL            kg         24.65                13.84           78.11
+2026-12-09 01:28:04 UTC | INFO | 2026-10            Onions          national     RETAIL            kg         19.98                15.76           26.78
+2026-12-09 01:28:04 UTC | INFO | 2026-10         Beef meat          national     RETAIL            kg        453.04               413.96            9.44
+2026-12-09 01:28:04 UTC | INFO | 2026-10              Milk          national     RETAIL         liter         36.38                33.38            8.99
+2026-12-09 01:28:04 UTC | INFO | 2026-10             Wheat          national     RETAIL            kg         29.64                27.50            7.78
+2026-12-09 01:28:04 UTC | INFO | 2026-10           Chicken          national     RETAIL          unit        139.48               130.00            7.29
+2026-12-09 01:28:04 UTC | INFO | 2026-10     Wheat (flour)          national     RETAIL            kg         24.18                22.62            6.90
+2026-12-09 01:28:04 UTC | INFO | 2026-10           Bananas          national     RETAIL            kg         40.70                38.67            5.25
+2026-12-09 01:28:04 UTC | INFO | 2026-10          Tomatoes          national     RETAIL            kg         21.67                21.08            2.80
+2026-12-09 01:28:04 UTC | INFO | 2026-10 Rice (unpackaged)          national     RETAIL            kg         29.71                28.96            2.59
+2026-12-09 01:28:04 UTC | INFO | 2026-10   Rice (packaged)          national     RETAIL            kg         39.07                38.53            1.40
+2026-12-09 01:28:04 UTC | INFO | 2026-10             Sugar          national     RETAIL            kg         39.97                42.40           -5.73
+2026-12-09 01:28:04 UTC | INFO | 2026-10              Eggs          national     RETAIL          unit          4.44                 5.52          -19.57
+2026-12-09 01:28:04 UTC | INFO | Transformation report saved.
+2026-12-09 01:28:04 UTC | INFO | Report: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\reports\transformation_report.md
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:04 UTC | INFO | DATA TRANSFORMATION COMPLETED SUCCESSFULLY!
+2026-12-09 01:28:04 UTC | INFO | ============================================================
+2026-12-09 01:28:05 UTC | INFO | COMPLETED: Data Transformation | Duration: 3.23 seconds
+2026-12-09 01:28:05 UTC | INFO | ============================================================
+2026-12-09 01:28:05 UTC | INFO | STARTING: Data Integration
+2026-12-09 01:28:05 UTC | INFO | Script: integration.py
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:28:08 UTC | INFO | STAGE 7: DATA INTEGRATION
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | Loading datasets...
+2026-12-09 01:28:08 UTC | INFO | FAO monthly shape: (1482, 24)
+2026-12-09 01:28:08 UTC | INFO | World Bank shape: (11, 4)
+2026-12-09 01:28:08 UTC | INFO | Governorates shape: (27, 13)
+2026-12-09 01:28:08 UTC | INFO | Market mapping shape: (1, 6)
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | FAO + WORLD BANK
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | FAO + World Bank right dataset unique keys: PASSED
+2026-12-09 01:28:08 UTC | INFO | Merge keys: ['iso3_country_code', 'year']
+2026-12-09 01:28:08 UTC | INFO | Cardinality: many_to_one
+2026-12-09 01:28:08 UTC | INFO | Left rows: 1482
+2026-12-09 01:28:08 UTC | INFO | Right rows: 11
+2026-12-09 01:28:08 UTC | INFO | Matched rows: 1352
+2026-12-09 01:28:08 UTC | INFO | Left only: 130
+2026-12-09 01:28:08 UTC | INFO | Right only: 0
+2026-12-09 01:28:08 UTC | INFO | Rows after merge: 1482
+2026-12-09 01:28:08 UTC | INFO | Row reconciliation: PASSED
+2026-12-09 01:28:08 UTC | INFO | Years with unavailable economic data: [2026]
+2026-12-09 01:28:08 UTC | INFO | Rows missing inflation: 130
+2026-12-09 01:28:08 UTC | INFO | Rows missing exchange rate: 130
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | FAO + MARKET MAPPING
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | FAO + Market Mapping right dataset unique keys: PASSED
+2026-12-09 01:28:08 UTC | INFO | Merge keys: ['market_normalized']
+2026-12-09 01:28:08 UTC | INFO | Cardinality: many_to_one
+2026-12-09 01:28:08 UTC | INFO | Left rows: 1482
+2026-12-09 01:28:08 UTC | INFO | Right rows: 1
+2026-12-09 01:28:08 UTC | INFO | Matched rows: 1482
+2026-12-09 01:28:08 UTC | INFO | Left only: 0
+2026-12-09 01:28:08 UTC | INFO | Right only: 0
+2026-12-09 01:28:08 UTC | INFO | Rows after merge: 1482
+2026-12-09 01:28:08 UTC | INFO | Row reconciliation: PASSED
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | GEOGRAPHIC INTEGRATION
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | National records: 1482
+2026-12-09 01:28:08 UTC | INFO | Local market records: 0
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | FAO + WIKIPEDIA GOVERNORATES
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | FAO + Wikipedia Governorates right dataset unique keys: PASSED
+2026-12-09 01:28:08 UTC | INFO | Merge keys: ['governorate']
+2026-12-09 01:28:08 UTC | INFO | Cardinality: many_to_one
+2026-12-09 01:28:08 UTC | INFO | Left rows: 1482
+2026-12-09 01:28:08 UTC | INFO | Right rows: 27
+2026-12-09 01:28:08 UTC | INFO | Matched rows: 0
+2026-12-09 01:28:08 UTC | INFO | Left only: 1482
+2026-12-09 01:28:08 UTC | INFO | Right only: 27
+2026-12-09 01:28:08 UTC | INFO | Rows after merge: 1482
+2026-12-09 01:28:08 UTC | INFO | Row reconciliation: PASSED
+2026-12-09 01:28:08 UTC | INFO | Unresolved local markets: 0
+2026-12-09 01:28:08 UTC | INFO | Governorate reference rows: 27
+2026-12-09 01:28:08 UTC | INFO | National records correctly classified: 1482
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | FINALIZING INTEGRATED DATASET
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | Integrated rows: 1482
+2026-12-09 01:28:08 UTC | INFO | Integrated columns: 43
+2026-12-09 01:28:08 UTC | INFO | Unique monthly IDs: 1482
+2026-12-09 01:28:08 UTC | INFO | Integrated dataset sample:
+2026-12-09 01:28:08 UTC | INFO |   month         commodity  median_price standard_unit  inflation_pct  exchange_rate_egp_per_usd governorate
+2026-12-09 01:28:08 UTC | INFO | 2015-01          Potatoes           2.9            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-01 Rice (unpackaged)           3.9            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-01             Sugar           5.5            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-01          Tomatoes           2.5            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-01     Wheat (flour)           4.2            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-02          Potatoes           2.3            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-02 Rice (unpackaged)           3.9            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-02             Sugar           5.5            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-02          Tomatoes           2.5            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | 2015-02     Wheat (flour)           4.0            kg       10.37049                   7.691258    national
+2026-12-09 01:28:08 UTC | INFO | Saved at: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\data\interim\integrated_monthly_prices.csv
+2026-12-09 01:28:08 UTC | INFO | Creating economic source trace...
+2026-12-09 01:28:08 UTC | INFO | Economic trace rows: 2834
+2026-12-09 01:28:08 UTC | INFO | Integration report created successfully.
+2026-12-09 01:28:08 UTC | INFO | Report: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\reports\integration_report.md
+2026-12-09 01:28:08 UTC | INFO | Final row reconciliation: PASSED
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | DATA INTEGRATION COMPLETED SUCCESSFULLY!
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | COMPLETED: Data Integration | Duration: 3.62 seconds
+2026-12-09 01:28:08 UTC | INFO | ============================================================
+2026-12-09 01:28:08 UTC | INFO | STARTING: Data Validation
+2026-12-09 01:28:08 UTC | INFO | Script: validation.py
+2026-12-09 01:28:11 UTC | INFO | ============================================================
+2026-12-09 01:28:11 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:28:11 UTC | INFO | STAGE 8: DATA VALIDATION
+2026-12-09 01:28:11 UTC | INFO | ============================================================
+2026-12-09 01:28:11 UTC | INFO | Integrated rows: 1482
+2026-12-09 01:28:11 UTC | INFO | Integrated columns: 43
+2026-12-09 01:28:11 UTC | INFO | 01 - Unique Monthly IDs: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 02 - Unique Business Keys: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 03 - Valid Country Code: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 04 - Valid Monthly Dates: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 05 - Dates Within Configured Range: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 06 - Positive Available Food Prices: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 07 - Valid Price Types: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 08 - Valid Currency: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 09 - Consistent Commodity Units: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 10 - Valid Geographic Classification: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 11 - Valid Governorate Names: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 12 - Positive Available Exchange Rates: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 13 - Correct Missing Price Flags: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 14 - Correct YoY Calculations: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 15 - Row Count Reconciliation: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 16 - Source Traceability: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 17 - Economic Indicators Consistency: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | 18 - Raw Files SHA256 Verification: PASSED | Failing rows: 0
+2026-12-09 01:28:11 UTC | INFO | ============================================================
+2026-12-09 01:28:11 UTC | INFO | VALIDATION SUMMARY
+2026-12-09 01:28:11 UTC | INFO | ============================================================
+2026-12-09 01:28:11 UTC | INFO | Total checks: 18
+2026-12-09 01:28:11 UTC | INFO | Passed checks: 18
+2026-12-09 01:28:11 UTC | INFO | Failed checks: 0
+2026-12-09 01:28:11 UTC | INFO | Report: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\reports\validation_report.md
+2026-12-09 01:28:11 UTC | INFO | ============================================================
+2026-12-09 01:28:11 UTC | INFO | DATA VALIDATION COMPLETED SUCCESSFULLY!
+2026-12-09 01:28:11 UTC | INFO | ============================================================
+2026-12-09 01:28:11 UTC | INFO | COMPLETED: Data Validation | Duration: 3.01 seconds
+2026-12-09 01:28:11 UTC | INFO | ============================================================
+2026-12-09 01:28:11 UTC | INFO | STARTING: Data Visualization
+2026-12-09 01:28:11 UTC | INFO | Script: visualization.py
+2026-12-09 01:28:16 UTC | INFO | Saved: 01_food_price_time_series.png
+2026-12-09 01:28:18 UTC | INFO | Saved: 02_unit_standardization_boxplots.png
+2026-12-09 01:28:19 UTC | INFO | Saved: 03_latest_month_yoy.png
+2026-12-09 01:28:20 UTC | INFO | Saved: 04_missingness_before_after.png
+2026-12-09 01:28:20 UTC | INFO | Saved: 05_price_distribution_before_after.png
+2026-12-09 01:28:21 UTC | INFO | Saved: 06_merge_match_results.png
+2026-12-09 01:28:21 UTC | INFO | Generated visualization_notes.md and visualization_report.md
+2026-12-09 01:28:21 UTC | INFO | Visualization completed: 6 pandas figures and per-figure findings.
+2026-12-09 01:28:22 UTC | INFO | COMPLETED: Data Visualization | Duration: 10.30 seconds
+2026-12-09 01:28:22 UTC | INFO | ============================================================
+2026-12-09 01:28:22 UTC | INFO | STARTING: Data Publishing
+2026-12-09 01:28:22 UTC | INFO | Script: publishing.py
+2026-12-09 01:28:24 UTC | INFO | ============================================================
+2026-12-09 01:28:24 UTC | INFO | EGYPTIAN FOOD PRICE MONITOR
+2026-12-09 01:28:24 UTC | INFO | STAGE 10: DATA PUBLISHING
+2026-12-09 01:28:24 UTC | INFO | ============================================================
+2026-12-09 01:28:24 UTC | INFO | Checking validation results...
+2026-12-09 01:28:24 UTC | INFO | Total checks: 18
+2026-12-09 01:28:24 UTC | INFO | Passed checks: 18
+2026-12-09 01:28:24 UTC | INFO | Failed checks: 0
+2026-12-09 01:28:24 UTC | INFO | Validation gate: PASSED
+2026-12-09 01:28:24 UTC | INFO | Dataset rows: 1482
+2026-12-09 01:28:24 UTC | INFO | Dataset columns: 43
+2026-12-09 01:28:24 UTC | INFO | Final monthly dataset published.
+2026-12-09 01:28:24 UTC | INFO | File: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\data\final\egypt_food_prices_monthly.csv
+2026-12-09 01:28:24 UTC | INFO | Published rows: 1482
+2026-12-09 01:28:24 UTC | INFO | Published columns: 43
+2026-12-09 01:28:25 UTC | INFO | Monthly pivot table published.
+2026-12-09 01:28:25 UTC | INFO | Pivot rows: 142
+2026-12-09 01:28:25 UTC | INFO | Pivot columns: 17
+2026-12-09 01:28:25 UTC | INFO | Data dictionary created.
+2026-12-09 01:28:25 UTC | INFO | Documented columns: 43
+2026-12-09 01:28:25 UTC | INFO | Dataset metadata created.
+2026-12-09 01:28:25 UTC | INFO | Metadata file: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\data\final\dataset_metadata.json
+2026-12-09 01:28:25 UTC | INFO | Published file manifest created.
+2026-12-09 01:28:25 UTC | INFO | Verified published files: 5
+2026-12-09 01:28:25 UTC | INFO | Publishing report created.
+2026-12-09 01:28:25 UTC | INFO | Report: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\reports\publishing_report.md
+2026-12-09 01:28:25 UTC | INFO | ============================================================
+2026-12-09 01:28:25 UTC | INFO | Final dataset rows: 1482
+2026-12-09 01:28:25 UTC | INFO | Final dataset columns: 43
+2026-12-09 01:28:25 UTC | INFO | Data dictionary entries: 43
+2026-12-09 01:28:25 UTC | INFO | Final directory: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\data\final
+2026-12-09 01:28:25 UTC | INFO | DATA PUBLISHING COMPLETED SUCCESSFULLY!
+2026-12-09 01:28:25 UTC | INFO | ============================================================
+2026-12-09 01:28:25 UTC | INFO | COMPLETED: Data Publishing | Duration: 3.26 seconds
+2026-12-09 01:28:25 UTC | INFO | Verifying final deliverables...
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: README.md
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: schedule.md
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: logs\pipeline.log
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: data\final\egypt_food_prices_monthly.csv
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: data\final\egypt_food_prices_pivot.csv
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: data\final\governorates_reference.csv
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: data\final\data_dictionary.csv
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: data\final\dataset_metadata.json
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: data\final\published_manifest.csv
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\validation_report.md
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\integration_report.md
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\cleaning_changelog.csv
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\data_quality_report.md
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\series_name_breakdown.csv
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\unit_conversion_table.csv
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\visualization_report.md
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\visualization_notes.md
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\publishing_report.md
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\figures\01_food_price_time_series.png
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\figures\02_unit_standardization_boxplots.png
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\figures\03_latest_month_yoy.png
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\figures\04_missingness_before_after.png
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\figures\05_price_distribution_before_after.png
+2026-12-09 01:28:25 UTC | INFO | OUTPUT VERIFIED: reports\figures\06_merge_match_results.png
+2026-12-09 01:28:25 UTC | INFO | Verified deliverables: 24
+2026-12-09 01:28:25 UTC | INFO | ============================================================
+2026-12-09 01:28:25 UTC | INFO | PIPELINE EXECUTION SUMMARY
+2026-12-09 01:28:25 UTC | INFO | Execution mode: OFFLINE
+2026-12-09 01:28:25 UTC | INFO | Completed stages: 10/10
+2026-12-09 01:28:25 UTC | INFO | Total duration: 50.19 seconds
+2026-12-09 01:28:25 UTC | INFO | Verified deliverables: 24
+2026-12-09 01:28:25 UTC | INFO | Overall status: SUCCESS
+2026-12-09 01:28:25 UTC | INFO | Summary report: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\reports\pipeline_summary.md
+2026-12-09 01:28:25 UTC | INFO | Log file: C:\Users\asmaa\Documents\Codex\2026-12-09\new-chat\outputs\Egyptian_Food_Price_Monitor\logs\pipeline_20261209_012735_168120_UTC.log
+2026-12-09 01:28:25 UTC | INFO | PIPELINE COMPLETED SUCCESSFULLY!
+2026-12-09 01:28:25 UTC | INFO | ============================================================
